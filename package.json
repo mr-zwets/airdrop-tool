@@ -5,7 +5,8 @@
   "main": "",
   "type": "module",
   "scripts": {
-    "airdrop": "tsx airdrop.ts"
+    "airdrop": "tsx airdrop.ts",
+    "typecheck": "tsc --noEmit"
   },
   "author": "",
   "license": "ISC",
@@ -14,5 +15,8 @@
     "dotenv": "^17.0.1",
     "mainnet-js": "^2.7.0",
     "tsx": "^4.20.3"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3"
   }
 }

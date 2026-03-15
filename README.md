@@ -16,7 +16,7 @@ Verify the source of the program and that is doing what it claims to be doing!
 
 ```
 git clone git@github.com:mr-zwets/airdrop-tool.git
-npm install
+pnpm install
 ```
 
 ## How to use it
@@ -36,5 +36,5 @@ There is a boolean in the `airdrop.ts` program to enable/disable airdrop to Taps
 Finally, run the airdrop tool with
 
 ```
-npm run airdrop
+pnpm airdrop
 ```
