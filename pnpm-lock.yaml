@@ -15,8 +15,8 @@ importers:
         specifier: ^17.0.1
         version: 17.3.1
       mainnet-js:
-        specifier: ^2.7.0
-        version: 2.7.34
+        specifier: ^3.1.7
+        version: 3.1.7
       tsx:
         specifier: ^4.20.3
         version: 4.21.0
@@ -316,8 +316,8 @@ packages:
   lossless-json@4.3.0:
     resolution: {integrity: sha512-ToxOC+SsduRmdSuoLZLYAr5zy1Qu7l5XhmPWM3zefCZ5IcrzW/h108qbJUKfOlDlhvhjUK84+8PSVX0kxnit0g==}
 
-  mainnet-js@2.7.34:
-    resolution: {integrity: sha512-CgcnXJDIuzcGcUDPKjkYoLkS9dMfJMjFl9weBA7+qvSiaUEVRJCeDKtYAR7g0Q5d40Uu0HPN19zkP1mWvhK9UA==}
+  mainnet-js@3.1.7:
+    resolution: {integrity: sha512-rOBN+qVON7Lhh2jrMwIA26xv23dAFULMR+DT+g9al9GnmNSdsUL2RuN50eWwkUxE2T4YFdTWT30FUKZczl8hRw==}
 
   ms@2.1.3:
     resolution: {integrity: sha512-6FlzubTLZG3J2a/NVCAleEhjzq5oxgHyaCU9yYXvcLsvoVaHJq/s5xXI6/XXP6tz7R9xAOtHnSO/tXtF3WRTlA==}
@@ -605,7 +605,7 @@ snapshots:
 
   lossless-json@4.3.0: {}
 
-  mainnet-js@2.7.34:
+  mainnet-js@3.1.7:
     dependencies:
       '@bitauth/libauth': 3.1.0-next.8
       '@electrum-cash/network': 4.2.2

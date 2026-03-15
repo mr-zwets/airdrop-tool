@@ -13,7 +13,7 @@
   "dependencies": {
     "chaingraph-ts": "^0.2.4",
     "dotenv": "^17.0.1",
-    "mainnet-js": "^2.7.0",
+    "mainnet-js": "^3.1.7",
     "tsx": "^4.20.3"
   },
   "devDependencies": {
